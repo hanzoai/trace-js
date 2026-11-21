@@ -4,6 +4,8 @@
 
 # trace-js
 
+[![Open in Hanzo](https://hanzo.app/badges/open-in-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/hanzoai/trace-js&ref=main&action=open) [![Edit with Hanzo](https://hanzo.app/badges/edit-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/hanzoai/trace-js&ref=main&action=edit) [![Deploy with Hanzo](https://hanzo.app/badges/deploy-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/hanzoai/trace-js&ref=main&action=deploy)
+
 [![MIT License](https://img.shields.io/badge/License-MIT-red.svg?style=flat-square)](https://opensource.org/licenses/MIT)
 [![CI test status](https://img.shields.io/github/actions/workflow/status/hanzo/trace-js/ci.yml?style=flat-square&label=All%20tests)](https://github.com/hanzoai/trace-js/actions/workflows/ci.yml?query=branch%3Amain)
 [![GitHub Repo stars](https://img.shields.io/github/stars/hanzo/hanzo?style=flat-square&logo=GitHub&label=hanzo%2Fhanzo)](https://github.com/hanzoai/hanzo)
